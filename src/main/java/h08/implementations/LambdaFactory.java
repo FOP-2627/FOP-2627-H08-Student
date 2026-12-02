@@ -79,9 +79,9 @@ public final class LambdaFactory {
      * @param delimiter the string used between elements
      * @return function that joins the input strings with {@code delimiter}
      */
-    @StudentImplementationRequired("H8.4.3")
+    @StudentImplementationRequired("H8.4.4")
     public static Object join(String delimiter) {
-        // TODO: H8.4.3
-        return org.tudalgo.algoutils.student.Student.crash("H8.4.3 - Remove if implemented");
+        // TODO: H8.4.4
+        return org.tudalgo.algoutils.student.Student.crash("H8.4.4 - Remove if implemented");
     }
 }
